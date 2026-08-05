@@ -11,11 +11,9 @@ dist/
 venv/
 env/
 
-# Data (raw scrapes + processed) — never commit
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+# Data — all generated synthetically; never commit
+data/*
+!data/.gitkeep
 
 # Jupyter
 .ipynb_checkpoints/
